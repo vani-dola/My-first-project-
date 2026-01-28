@@ -1,2 +1,4 @@
 # My-first-project-
-My first GitHub repository 
+i am vani
+cs student
+now learn GitHub
